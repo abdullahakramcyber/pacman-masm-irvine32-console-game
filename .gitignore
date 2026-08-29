@@ -1,0 +1,18 @@
+# MASM build files
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.res
+*.lib
+*.exp
+
+# Visual Studio
+.vs/
+.vscode/
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
